@@ -105,11 +105,17 @@ end
 <hr>
 <h2>Sample Input and Output</h2>
 
-![Sample 1](sample_1.png)
-![Sample 2](sample_2.png)
-![Sample 3](sample_3.png)
-![Sample 4](sample_4.png)
-![Sample 5](sample_5.png)
+<img width="520" height="334" alt="image" src="https://github.com/user-attachments/assets/4ed64dae-42e1-42b9-ac4c-4885fe8e7f85" />
+
+
+<img width="520" height="446" alt="image" src="https://github.com/user-attachments/assets/b920879d-745d-4e1d-b2e2-ff254df6abbd" />
+
+
+<img width="520" height="446" alt="image" src="https://github.com/user-attachments/assets/8fba5e7d-f1f3-473b-b51c-5e41db42bae8" />
+
+<img width="520" height="446" alt="image" src="https://github.com/user-attachments/assets/e006b642-8db3-4580-a14e-8e5337dfb56f" />
+
+<img width="520" height="586" alt="image" src="https://github.com/user-attachments/assets/29314d9f-098a-471b-a721-a242024f29f4" />
 
 <h2>Program:</h2>
 
@@ -275,11 +281,13 @@ if __name__ == "__main__":
     main()
 ```
 <h2>Output:</h2>
-<img width="520" height="1258" alt="Output 1" src="output_1.png" /><BR><BR>
 
-<img width="520" height="782" alt="Output 2" src="output_2.png" /><BR><BR>
+<img width="520" height="1258" alt="image" src="https://github.com/user-attachments/assets/c421ebf5-cfdc-47ce-b914-13beb5c54c73" />
 
-<img width="520" height="810" alt="Output 3" src="output_3.png" />
+<img width="520" height="782" alt="image" src="https://github.com/user-attachments/assets/1f9cb8ee-cc09-41cf-9a5d-039f1c575c08" />
+
+<img width="520" height="810" alt="image" src="https://github.com/user-attachments/assets/d5fa9070-52cd-4137-97dc-4e7ccf0c87e2" />
+
 
 <hr>
 <h2>Result:</h2>
